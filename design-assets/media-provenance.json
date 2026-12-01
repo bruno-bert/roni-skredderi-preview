@@ -1,0 +1,41 @@
+{
+  "assets": [
+    {
+      "id": "workshop",
+      "source_ids": [
+        "photo-source"
+      ],
+      "source_url": "https://unsplash.com/photos/people-are-sewing-clothes-with-sewing-machines-6Zh87jbMSEA",
+      "download_url": "https://images.unsplash.com/photo-1746395592054-dc3aed101f72?auto=format&fit=crop&w=1600&q=80",
+      "local_path": "research/roni-skredderi/assets/workshop.jpg",
+      "status": "downloaded",
+      "media_type": "image/jpeg",
+      "description": "Illustrative tailoring photograph; not the actual business or staff.",
+      "suggested_use": "process illustration",
+      "rights_status": "known-permitted",
+      "rights_evidence": "Source photo explicitly says Free to use under the Unsplash License; license saved in sources/photo-license.json.",
+      "sha256": "8426371eda4c394fd28ae6606a86c6b8bba742a2f6df9482d7131aab85924521",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "id": "details",
+      "source_ids": [
+        "detail-photo"
+      ],
+      "source_url": "https://unsplash.com/photos/white-tape-measure-and-gray-scissors-qQKv7r1BaRw",
+      "download_url": "https://images.unsplash.com/photo-1536867520774-5b4f2628a69b?auto=format&fit=crop&w=1600&q=80",
+      "local_path": "research/roni-skredderi/assets/details.jpg",
+      "status": "downloaded",
+      "media_type": "image/jpeg",
+      "description": "Illustrative tailoring photograph; not the actual business or staff.",
+      "suggested_use": "hero",
+      "rights_status": "known-permitted",
+      "rights_evidence": "Source photo explicitly says Free to use under the Unsplash License; license saved in sources/photo-license.json.",
+      "sha256": "a601e389e56b4d6aa6357ffbbc8febb16f7a22d6ab305b497c4f7d08897b836c",
+      "width": 1600,
+      "height": 2133
+    }
+  ],
+  "note": "Only licensed illustrative photographs are published. Client images with unknown rights are not included."
+}

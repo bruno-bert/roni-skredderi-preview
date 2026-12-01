@@ -1,0 +1,123 @@
+{
+  "name": "Roni Skredderi",
+  "wordmark": "Roni",
+  "descriptor": "SKREDDERI",
+  "locale": "nb-NO",
+  "preview": "Designforslag · Ikke en offisiell nettside",
+  "skip": "Hopp til innhold",
+  "nav": [
+    {
+      "label": "Tjenester",
+      "href": "#tjenester"
+    },
+    {
+      "label": "Slik fungerer det",
+      "href": "#slik-fungerer-det"
+    },
+    {
+      "label": "Finn oss",
+      "href": "#finn-oss"
+    }
+  ],
+  "phoneLabel": "41 12 90 52",
+  "phoneUrl": "tel:+4741129052",
+  "whatsapp": "https://wa.me/4741129052",
+  "whatsappLabel": "Skriv på WhatsApp",
+  "callLabel": "Ring oss",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJe7YFYwBvQUYRZJEggU5h3x8",
+  "directions": "Få veibeskrivelse",
+  "instagram": "https://www.instagram.com/refatruni/",
+  "instagramLabel": "Se arbeidet på Instagram",
+  "eyebrow": "TØYENGATA 3 · GRØNLAND, OSLO",
+  "heroTitle": "Favorittplagget.",
+  "heroItalic": "Bare litt bedre.",
+  "heroText": "En bukse som sitter riktig. En kjole med rett lengde. Hos Roni kan du få klærne tilpasset og reparert, her på Grønland.",
+  "heroCta": "La oss se på plagget",
+  "heroAlt": "Illustrasjonsfoto: målebånd, tråd og saks på stoff.",
+  "heroNote": "TILPASNING & REPARASJON",
+  "proofLabel": "Google Maps",
+  "proofRating": "5,0 / 5",
+  "proofCount": "661 anmeldelser",
+  "proofDate": "Registrert 1. desember 2026",
+  "address": "Tøyengata 3",
+  "city": "0190 Oslo · Grønland",
+  "servicesKicker": "01 / DET VI HJELPER MED",
+  "servicesTitle": "Små endringer.",
+  "servicesItalic": "Stor forskjell.",
+  "servicesText": "Ta med plagget og fortell hva du ønsker. Vi ser på passform, detaljer og mulighetene sammen.",
+  "services": [
+    {
+      "title": "Tilpasning",
+      "text": "Justering av lengde og passform på bukser, kjoler og andre klær.",
+      "tags": "BUKSER · KJOLER · PASSFORM"
+    },
+    {
+      "title": "Reparasjon",
+      "text": "Sømmer, glidelåser og detaljer som trenger litt omtanke.",
+      "tags": "SØMMER · GLIDELÅSER · DETALJER"
+    },
+    {
+      "title": "Endringer",
+      "text": "Har du et plagg du vil endre? Ta det med, så snakker vi om hva som lar seg gjøre.",
+      "tags": "DINE PLAGG · DINE ØNSKER"
+    }
+  ],
+  "processKicker": "02 / FRA PLAGG TIL PASSFORM",
+  "processTitle": "Det begynner med",
+  "processItalic": "en liten prat.",
+  "processText": "Du trenger ikke vite navnet på sømmen. Vis oss hva du vil endre, så finner vi ut av resten sammen.",
+  "process": [
+    {
+      "title": "Kom innom",
+      "text": "Ta med plagget til Tøyengata 3, eller ring først hvis du vil spørre om noe."
+    },
+    {
+      "title": "Finn riktig løsning",
+      "text": "Vi ser på ønskene dine og avklarer arbeidet, pris og leveringstid."
+    },
+    {
+      "title": "Bruk det igjen",
+      "text": "Hent plagget når det er klart, med endringene vi har avtalt."
+    }
+  ],
+  "detailAlt": "Illustrasjonsfoto: et plagg blir sydd ved en symaskin.",
+  "visitKicker": "03 / FINN OSS PÅ GRØNLAND",
+  "visitTitle": "Rett rundt",
+  "visitItalic": "hjørnet.",
+  "visitText": "Et plagg som trenger en justering? Kom innom eller ta kontakt.",
+  "hoursTitle": "Åpningstider",
+  "hours": [
+    {
+      "day": "Mandag–lørdag",
+      "time": "10.00–20.00"
+    },
+    {
+      "day": "Søndag",
+      "time": "Stengt"
+    }
+  ],
+  "hoursNote": "Oppgitt i offentlig katalog. Ring gjerne for å bekrefte før besøket.",
+  "contactTitle": "Ta kontakt",
+  "faqTitle": "Før du kommer",
+  "faqs": [
+    {
+      "q": "Hva koster en tilpasning?",
+      "a": "Prisen avhenger av plagget og arbeidet. Ta kontakt eller kom innom for å avklare hva du ønsker og få et pristilbud."
+    },
+    {
+      "q": "Hvor lang tid tar det?",
+      "a": "Leveringstid avtales for hvert oppdrag. Ring hvis du trenger plagget til en bestemt dag."
+    },
+    {
+      "q": "Må jeg bestille time?",
+      "a": "Ta gjerne kontakt på telefon eller WhatsApp først, så avklarer vi besøket."
+    }
+  ],
+  "footerLine": "Gi klærne en ny runde.",
+  "illustrationCredit": "Illustrasjonsfoto: Wiktoria Skrzekotowska og pina messina / Unsplash. Bildene viser ikke Roni eller verkstedet.",
+  "creditLink": "https://unsplash.com/license",
+  "previewNote": "Uavhengig designforslag. Innhold, åpningstider og bruk av virksomhetens navn må godkjennes før en offisiell lansering.",
+  "metaTitle": "Roni Skredderi | Tilpasning og reparasjon i Oslo",
+  "metaDescription": "Et designforslag for Roni Skredderi på Grønland. Tilpasning og reparasjon av klær i Tøyengata 3, Oslo. Kontakt på 41 12 90 52.",
+  "instagramName": "Instagram"
+}

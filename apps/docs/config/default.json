@@ -1,0 +1,15 @@
+{
+  "basePath": "/roni-skredderi-preview/docs",
+  "siteUrl": "https://bruno-bert.github.io",
+  "infra": {
+    "config": {
+      "provider": "json"
+    },
+    "cms": {
+      "provider": "json",
+      "json": {
+        "locale": "en-US"
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Roni Skredderi — design proposal",
+  "description": "T0 static website preview, provenance and release notes.",
+  "sections": [
+    {
+      "title": "Scope and facts",
+      "text": "A Norwegian single-page tailoring website at Tøyengata 3, Oslo. Real telephone, validated WhatsApp, Maps and Instagram links. No booking backend, submission storage or simulated messages. Source research retained privately in the Site Studio workspace."
+    },
+    {
+      "title": "Architecture",
+      "text": "CMS JSON passes through the CMS port, JSON adapter, ContentFactory and ConfigManager. Shift keys: infra.cms.provider=json, infra.config.provider=json; CONFIG_PROVIDER=json|env. apps/web locale nb-NO; apps/docs en-US. Unknown providers fail at build time."
+    },
+    {
+      "title": "Visual direction and media",
+      "text": "Proposed paper/ink/vermilion identity, typographic wordmark and editorial composition. Licensed Unsplash illustrative photographs by Wiktoria Skrzekotowska and pina messina are not the actual staff/workshop. Client photos with unknown publication rights were not published."
+    },
+    {
+      "title": "Motion",
+      "text": "Emil/ask-emil → find-animation-opportunities → animate/choreograph → review-animations. One-shot hero sequence, once-only section reveals, fine-pointer hover and press feedback; movement/delays collapse under reduced motion. Addresses and contact actions remain available immediately."
+    },
+    {
+      "title": "Verification and release",
+      "text": "Build/static export, responsive browser review and Lighthouse enabled. Storybook, automated tests, lint and coverage disabled. No existing website baseline. Personal GitHub Pages noindex preview; public source repository. Firebase final release requires separate explicit instruction."
+    },
+    {
+      "title": "Source limitations",
+      "text": "Google snapshot 5.0/661 on December 1, 2026; no self-serving aggregateRating schema or fabricated testimonials. Hours came from a public directory and are qualified on-page. No verified prices, deadlines or email. Source facts and business approval require confirmation before official use."
+    }
+  ]
+}
