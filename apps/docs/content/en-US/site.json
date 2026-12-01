@@ -25,6 +25,10 @@
     {
       "title": "Source limitations",
       "text": "Google snapshot 5.0/661 on December 1, 2026; no self-serving aggregateRating schema or fabricated testimonials. Hours came from a public directory and are qualified on-page. No verified prices, deadlines or email. Source facts and business approval require confirmation before official use."
+    },
+    {
+      "title": "Performance refinement",
+      "text": "The initial mobile Lighthouse run identified oversized JPEGs. Replaced both with locally served 640/1280px WebP sources and responsive sizes. Original research assets remain private. Preview noindex is deliberately retained."
     }
   ]
 }

@@ -15,8 +15,26 @@
       "rights_status": "known-permitted",
       "rights_evidence": "Source photo explicitly says Free to use under the Unsplash License; license saved in sources/photo-license.json.",
       "sha256": "8426371eda4c394fd28ae6606a86c6b8bba742a2f6df9482d7131aab85924521",
-      "width": 1600,
-      "height": 1067
+      "width": 1800,
+      "height": 1200,
+      "variants": [
+        {
+          "file": "apps/web/public/images/workshop-small.webp",
+          "width": 640,
+          "height": 427,
+          "bytes": 43114,
+          "source_url": "https://images.unsplash.com/photo-1746395592054-dc3aed101f72?fm=webp&fit=crop&w=640&q=75",
+          "sha256": "0ba602b330e92372a6ba12330a7af3472f5512f1cf1974790cb82b3123fde91b"
+        },
+        {
+          "file": "apps/web/public/images/workshop-large.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 144910,
+          "source_url": "https://images.unsplash.com/photo-1746395592054-dc3aed101f72?fm=webp&fit=crop&w=1280&q=75",
+          "sha256": "38618fb436cc39278f8d186fabf9ec7f68022cedd60d1c0bbcbde76f4f892408"
+        }
+      ]
     },
     {
       "id": "details",
@@ -34,8 +52,26 @@
       "rights_evidence": "Source photo explicitly says Free to use under the Unsplash License; license saved in sources/photo-license.json.",
       "sha256": "a601e389e56b4d6aa6357ffbbc8febb16f7a22d6ab305b497c4f7d08897b836c",
       "width": 1600,
-      "height": 2133
+      "height": 2133,
+      "variants": [
+        {
+          "file": "apps/web/public/images/details-small.webp",
+          "width": 640,
+          "height": 853,
+          "bytes": 111118,
+          "source_url": "https://images.unsplash.com/photo-1536867520774-5b4f2628a69b?fm=webp&fit=crop&w=640&q=75",
+          "sha256": "436fb9056165d2a0eba6bfaf89c717fdee371dcbbc9a91c6802f5c5ef11b6f0a"
+        },
+        {
+          "file": "apps/web/public/images/details-large.webp",
+          "width": 1280,
+          "height": 1707,
+          "bytes": 483082,
+          "source_url": "https://images.unsplash.com/photo-1536867520774-5b4f2628a69b?fm=webp&fit=crop&w=1280&q=75",
+          "sha256": "afb250e47e73f8eaf1835c8c1fc9a70329ba43ec200628d540005baa2106c5fb"
+        }
+      ]
     }
   ],
-  "note": "Only licensed illustrative photographs are published. Client images with unknown rights are not included."
+  "note": "Known-permitted illustrative stock, not actual staff/workshop. Responsive WebP variants served locally."
 }
